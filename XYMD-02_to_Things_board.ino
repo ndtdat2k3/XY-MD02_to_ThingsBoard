@@ -1,17 +1,20 @@
 #include <WiFi.h>
 #include <PubSubClient.h>
 #include <ModbusMaster.h>
+#include "secret.h"
 
 // ================= CẤU HÌNH WIFI & THINGSBOARD =================
-const char* ssid = "IOTMIND";           // Tên Wifi
-const char* password = "mindprojects";  // Mật khẩu Wifi
+// const char* ssid = "******";           // Tên Wifi
+// const char* password = "*******";  // Mật khẩu Wifi
 
 // Server ThingsBoard Cloud (Bản Maker/Paid)
-const char* mqtt_server = "thingsboard.cloud"; 
-const int mqtt_port = 1883;
+//const char* mqtt_server = "thingsboard.cloud"; 
+//const int mqtt_port = 1883;
 
 // Access Token của thiết bị Dat_test_XY_MD02
-const char* device_token = "eIwDCJ76c5T6hPFy7Qy4"; 
+//const char* device_token = "***********"; 
+
+// token và Wifi trong file secret
 
 // ================= CẤU HÌNH MODBUS (RS485) =================
 #define MAX485_DE_RE  4   // Chân kích hoạt gửi/nhận
